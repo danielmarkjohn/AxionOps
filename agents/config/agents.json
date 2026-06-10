@@ -1,0 +1,34 @@
+{
+  "runtime": {
+    "timezone": "Asia/Kolkata",
+    "defaultIntervalSeconds": 1800
+  },
+  "agents": [
+    {
+      "id": "stock-monitor",
+      "name": "Stock Monitor Agent",
+      "enabled": true,
+      "workflow": "stock-monitor",
+      "schedule": {
+        "intervalSeconds": 1800
+      },
+      "llm": {
+        "enabled": true,
+        "provider": "openai"
+      }
+    },
+    {
+      "id": "job-application",
+      "name": "Job Application Agent",
+      "enabled": false,
+      "workflow": "job-application",
+      "schedule": {
+        "intervalSeconds": 86400
+      },
+      "llm": {
+        "enabled": true,
+        "provider": "openai"
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "company": "Bharti Airtel",
+  "queryLabel": "Airtel Share Price",
+  "symbol": "BHARTIARTL",
+  "source": "screener",
+  "sourceUrl": "https://www.screener.in/company/BHARTIARTL/consolidated/",
+  "logFile": "logs/stock-prices.log",
+  "alert": {
+    "percentThreshold": 2.0
+  }
+}

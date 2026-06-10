@@ -1,0 +1,6 @@
+{
+  "targetRole": "Software Engineer",
+  "regions": ["India", "Remote"],
+  "applicationLogFile": "logs/job-applications.log",
+  "notes": "Placeholder workflow for future automation expansion."
+}
